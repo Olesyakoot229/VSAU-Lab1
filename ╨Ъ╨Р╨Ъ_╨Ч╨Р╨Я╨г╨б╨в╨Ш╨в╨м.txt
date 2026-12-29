@@ -1,0 +1,14 @@
+1. Библиотеки:
+   pip install PyQt5 SQLAlchemy matplotlib pytest
+
+2. Запуск программы:
+   python main.py
+
+3. Тесты (из папки проекта):
+   pytest tests/ -v
+
+4. Сборка exe:
+   pip install pyinstaller
+   pyinstaller --onefile --windowed --name Harvest main.py
+   Готовый файл: dist/Harvest.exe
+   (файл базы harvest.db создаётся рядом с Harvest.exe при первом запуске)
